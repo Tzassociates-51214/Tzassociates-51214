@@ -1,16 +1,21 @@
-## Hi there 👋
+# Zilly Shah
 
-<!--
-**Tzassociates-51214/Tzassociates-51214** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**E-commerce Growth Strategist & Web Developer — Founder, TZ Associates**
 
-Here are some ideas to get you started:
+I build Shopify stores that convert — and scale them with Meta ads.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- Shopify store development (fashion, cosmetics, gadgets)
+- Conversion rate optimization (CRO) and store audits
+- Meta Ads management
+- Product listing optimization
+- Automation with n8n, WhatsApp workflows and AI agents
+
+## Currently
+- Building TZ Associates, an e-commerce growth agency
+- Creating Folio browser mods and open-source tools
+- Building n8n automation workflows for e-commerce and logistics
+
+## Contact
+- Email: pinspiremedia1234@gmail.com
+- Location: Faisalabad, Pakistan
