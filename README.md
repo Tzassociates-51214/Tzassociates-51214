@@ -1,14 +1,14 @@
 <div align="center">
 
-# Zilly Shah
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Zilly%20Shah&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=E-commerce%20Growth%20Strategist%20%26%20Web%20Developer&descAlignY=58&descSize=20" width="100%" />
 
-### E-commerce Growth Strategist & Web Developer
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=650&lines=I+build+Shopify+stores+that+convert;Meta+ads+that+sell%2C+not+just+reach;n8n+automation+for+e-commerce;Founder%2C+TZ+Associates)](https://git.io/typing-svg)
+
 **Founder, TZ Associates** · Faisalabad, Pakistan
 
-*I build Shopify stores that convert — and scale them with Meta ads and n8n automation.*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge)](https://muse.ai/s/portfolio-2-fxk5xqxltpcxcxexj)
-[![Email](https://img.shields.io/badge/Email-pinspiremedia1234%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinspiremedia1234@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://muse.ai/s/portfolio-2-fxk5xqxltpcxcxexj)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pinspiremedia1234@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Tzassociates--51214-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tzassociates-51214)
 
 </div>
 
@@ -26,15 +26,20 @@
 
 ## Tech stack
 
-![Shopify](https://img.shields.io/badge/Shopify-96bf48?style=flat-square&logo=shopify&logoColor=white)
-![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0081FB?style=flat-square&logo=meta&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
+<div align="center">
+
+![Shopify](https://img.shields.io/badge/Shopify-96bf48?style=for-the-badge&logo=shopify&logoColor=white)
+![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0081FB?style=for-the-badge&logo=meta&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+
+</div>
 
 ## Featured projects
+
 - [Folio Mods Collection](https://github.com/Tzassociates-51214/folio-mods-collection) — 11 Folio browser mods in your wallpaper's colors
 - [TZ Custom Skills](https://github.com/Tzassociates-51214/tz-custom-skills) — custom AI agent skill packs for marketing, Shopify and automation
 - [n8n Automation Templates](https://github.com/Tzassociates-51214/n8n-automation-templates) — done-for-you n8n workflows for e-commerce
@@ -45,8 +50,25 @@
 - Creating **Folio browser mods** and open-source tools
 - Building **n8n automation workflows** for e-commerce and logistics
 
+## GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Tzassociates-51214&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tzassociates-51214&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
+
+<img src="https://streak-stats.demolab.com?user=Tzassociates-51214&theme=tokyonight&hide_border=true&background=0d1117" />
+
+</div>
+
 ## Contact
 
 - Email: pinspiremedia1234@gmail.com
 - Location: Faisalabad, Pakistan
 - Portfolio: https://muse.ai/s/portfolio-2-fxk5xqxltpcxcxexj
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+
+</div>
