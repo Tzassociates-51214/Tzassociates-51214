@@ -59,6 +59,17 @@
 
 <img src="https://streak-stats.demolab.com?user=Tzassociates-51214&theme=tokyonight&hide_border=true&background=0d1117" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tzassociates-51214&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%" />
+
+</div>
+
+## Contribution snake
+<div align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tzassociates-51214/Tzassociates-51214/output/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tzassociates-51214/Tzassociates-51214/output/github-snake.svg" />
+<img alt="github-snake" src="https://raw.githubusercontent.com/Tzassociates-51214/Tzassociates-51214/output/github-snake.svg" />
+</picture>
 </div>
 
 ## Contact
