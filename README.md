@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Zilly%20Shah&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=E-commerce%20Growth%20Strategist%20%26%20Web%20Developer&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Zilly%20Shah&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=E-commerce%20Growth%20Strategist%20%26%20Web%20Developer&descAlignY=58&descSize=20" width="100%" />
+
+# Zilly Shah
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=650&lines=I+build+Shopify+stores+that+convert;Meta+ads+that+sell%2C+not+just+reach;n8n+automation+for+e-commerce;Founder%2C+TZ+Associates)](https://git.io/typing-svg)
 
@@ -71,6 +73,10 @@
 <img alt="github-snake" src="https://raw.githubusercontent.com/Tzassociates-51214/Tzassociates-51214/output/github-snake.svg" />
 </picture>
 </div>
+
+## Want a profile like this?
+I build modern animated GitHub profiles for developers — banners, typing animations, stats cards, contribution snake and featured projects, done for you.
+**[GitHub Profile Build Service](https://github.com/Tzassociates-51214/github-profile-build-service)** — message me to order: pinspiremedia1234@gmail.com
 
 ## Contact
 
