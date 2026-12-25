@@ -53,16 +53,12 @@
 - Building **n8n automation workflows** for e-commerce and logistics
 
 ## GitHub stats
-
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Tzassociates-51214&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tzassociates-51214&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tzassociates-51214&theme=tokyonight" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tzassociates-51214&theme=tokyonight" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tzassociates-51214&theme=tokyonight" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tzassociates-51214&theme=tokyonight" height="165" />
 <img src="https://streak-stats.demolab.com?user=Tzassociates-51214&theme=tokyonight&hide_border=true&background=0d1117" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tzassociates-51214&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%" />
-
 </div>
 
 ## Contribution snake
