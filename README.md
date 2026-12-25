@@ -34,6 +34,11 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
 
+## Featured projects
+- [Folio Mods Collection](https://github.com/Tzassociates-51214/folio-mods-collection) — 11 Folio browser mods in your wallpaper's colors
+- [TZ Custom Skills](https://github.com/Tzassociates-51214/tz-custom-skills) — custom AI agent skill packs for marketing, Shopify and automation
+- [n8n Automation Templates](https://github.com/Tzassociates-51214/n8n-automation-templates) — done-for-you n8n workflows for e-commerce
+
 ## Currently
 
 - Building **TZ Associates**, an e-commerce growth agency
