@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Zilly%20Shah&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=E-commerce%20Growth%20Strategist%20%26%20Web%20Developer&descAlignY=58&descSize=20" width="100%" />
-
 # Zilly Shah
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=650&lines=I+build+Shopify+stores+that+convert;Meta+ads+that+sell%2C+not+just+reach;n8n+automation+for+e-commerce;Founder%2C+TZ+Associates)](https://git.io/typing-svg)
@@ -79,9 +77,3 @@ I build modern animated GitHub profiles for developers — banners, typing anima
 - Email: pinspiremedia1234@gmail.com
 - Location: Faisalabad, Pakistan
 - Portfolio: https://muse.ai/s/portfolio-2-fxk5xqxltpcxcxexj
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
-
-</div>
