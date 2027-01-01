@@ -7,7 +7,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00F5FF&center=true&vCenter=true&width=720&lines=I+build+Shopify+stores+that+convert;Meta+ads+that+sell%2C+not+just+reach;n8n+automation+for+e-commerce;One+open-source+project+every+day" alt="Neon typing animation" />
 
-<a href="https://muse.ai/s/portfolio-2-fxk5xqxltpcxcxexj"><img src="https://img.shields.io/badge/PORTFOLIO-00F5FF?style=for-the-badge&logoColor=black" /></a>
+<a href="https://zillayshah.edgeone.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-00F5FF?style=for-the-badge&logoColor=black" /></a>
 <a href="mailto:pinspiremedia1234@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF00E5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/Tzassociates-51214?tab=followers"><img src="https://img.shields.io/github/followers/Tzassociates-51214?label=FOLLOWERS&style=for-the-badge&color=39FF14" /></a>
 <img src="https://komarev.com/ghpvc/?username=Tzassociates-51214&style=for-the-badge&color=FF00E5&label=PROFILE+VIEWS" />
